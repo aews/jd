@@ -1,0 +1,2419 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: true
+dns:
+  enable: true
+  listen: 127.0.0.1:1053
+  ipv6: true
+  prefer-h3: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+    - localhost
+    - +.localhost
+    - +.lan
+    - +.local
+    - +.home.arpa
+  use-hosts: true
+  use-system-hosts: true
+  respect-rules: true
+  default-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://223.6.6.6/dns-query#DIRECT
+  proxy-server-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://223.6.6.6/dns-query#DIRECT
+  direct-nameserver:
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://doh.pub/dns-query#DIRECT
+  direct-nameserver-follow-policy: false
+  nameserver-policy:
+    geosite:cn:
+      - https://223.5.5.5/dns-query#DIRECT
+      - https://doh.pub/dns-query#DIRECT
+  nameserver:
+    - https://1.1.1.1/dns-query
+    - https://1.0.0.1/dns-query
+proxies:
+  - type: anytls
+    name: 香港1
+    server: ibsdsf.df6h451rh.xin
+    port: 443
+    password: 2902c46c8493
+    udp: true
+    tls: true
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰1
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-22 | free-nodes
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国1
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: SS-03 | free-nodes
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: SS-05 | free-nodes
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰+1
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰+3
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹 意大利 | ITA
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰+3 (2)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-16 | free-nodes
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹 意大利 | ITA (2)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹 意大利 | ITA (3)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹 意大利 | ITA (4)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-23 | free-nodes
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-24 | free-nodes
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹 意大利 | ITA (5)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-17 | free-nodes
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: SS-04 | free-nodes
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (2)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: SS-06 | free-nodes
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (3)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (4)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国1 (2)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-23 | free-nodes (2)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (5)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹 意大利 | ITA (6)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: wireguard
+    name: 美国1 (3)
+    server: 188.114.97.168
+    port: 1018
+    password: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    private-key: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    mtu: 1280
+  - type: wireguard
+    name: 美国12
+    server: 188.114.97.168
+    port: 1018
+    password: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    private-key: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    mtu: 1280
+  - type: anytls
+    name: 🇭🇰_HK_香港_IPV4
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - type: anytls
+    name: 🇹🇼_TW_台湾_IPV4 (2)
+    server: rtifgjdr.df6h451rh.xin
+    port: 443
+    password: 2902c46c8493
+    udp: true
+    tls: true
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+  - type: anytls
+    name: US_美国1
+    server: sdf65h46wr.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (4)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (5)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (3)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (8)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (6)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 🇮🇹_IT_意大利_IPV4 (7)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: anytls
+    name: 🇹🇼_TW_台湾_IPV4
+    server: mfjh645drfj1dr6j5.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: px.ads.linkedin.com
+    sni: px.ads.linkedin.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - type: anytls
+    name: 德国1
+    server: sdf65h46wr.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: false
+  - type: ss
+    name: 德国1 (2)
+    server: 47.254.183.65
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 德国1 (3)
+    server: 153.56.231.249
+    port: 443
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 3dbd67t.pl11.hopnode.icu
+    sni: 3dbd67t.pl11.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc
+      short-id: 9f1abc4b96082001
+  - type: ss
+    name: 德国1 (4)
+    server: 47.254.149.216
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 俄罗斯1
+    server: 155.212.190.83
+    port: 443
+    uuid: IMBAVPN_ebe820b6_1_1
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: amd.com
+    sni: amd.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
+      short-id: "02"
+  - type: vless
+    name: 俄罗斯1 (2)
+    server: 155.212.190.83
+    port: 443
+    uuid: 9d5eed7b-48f6-5c06-a080-f41e378dffa8
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: amd.com
+    sni: amd.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
+      short-id: "02"
+  - type: vless
+    name: 俄罗斯1 (3)
+    server: 155.212.190.83
+    port: 443
+    uuid: IMBAVPN_ebe820b6_1_1
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: amd.com
+    sni: amd.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
+      short-id: "02"
+  - type: vless
+    name: 俄罗斯1 (4)
+    server: bdc5a0t.lt3.h1clayd.click
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    servername: bdc5a0t.lt3.h1clayd.click
+    sni: bdc5a0t.lt3.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - type: vless
+    name: 荷兰1
+    server: 87.58.203.176
+    port: 8443
+    uuid: 6e79ac0c-fe6a-4160-9ce3-27bc98a8d8dd
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl15.zelviroi.org
+    sni: nl15.zelviroi.org
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+      short-id: 7da3ba09a037e956
+  - type: vless
+    name: 荷兰1 (2)
+    server: 87.58.203.180
+    port: 8443
+    uuid: 655be710-3419-4bd8-8e74-27636bb9f041
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl15.zelviroi.org
+    sni: nl15.zelviroi.org
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+      short-id: 7da3ba09a037e956
+  - type: vless
+    name: 荷兰1 (3)
+    server: c2a3fcg.de27.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c2a3fcg.de27.hopnode.icu
+    sni: c2a3fcg.de27.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: 54a479e84023e8c0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+  - type: vless
+    name: 荷兰1 (4)
+    server: 13.141.51.162
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    sni: 55661dt.nl9.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+  - type: vless
+    name: 荷兰1 (5)
+    server: 87.58.203.170
+    port: 8443
+    uuid: 57f04d25-ae16-465d-ae51-317eef24f89d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl15.zelviroi.org
+    sni: nl15.zelviroi.org
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+      short-id: 7da3ba09a037e956
+  - type: vless
+    name: 美国1 (4)
+    server: 204.152.198.135
+    port: 57938
+    uuid: d62f1228-251a-4fa9-a739-093244083cab
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.sony.ie
+    sni: www.sony.ie
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: W_VahGtN28jS59zNCnex-Bfpz2eNVY5VveQwkHoUZgQ
+      short-id: acb05d85369b
+  - type: vless
+    name: 美国1 (5)
+    server: 96.44.178.67
+    port: 52281
+    uuid: ef3d730e-185e-4f2c-b716-26d113046bf2
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.sony.fi
+    sni: www.sony.fi
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: Dqi139W6LrS-hHFHhcIxQPY4lb6t54kZFrB2XEPr9A8
+      short-id: 94936509e84407de
+  - type: trojan
+    name: 美国1 (6)
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    udp: true
+    tls: true
+    servername: hk.catxstar.com
+    sni: hk.catxstar.com
+    skip-cert-verify: false
+  - type: vless
+    name: 美国1 (7)
+    server: 201.34.142.108
+    port: 443
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/nlrelay01/
+      mode: auto
+  - type: ss
+    name: 美国1 (8)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国1 (9)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国1 (10)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 美国1 (11)
+    server: 8d3887t.nl25.h1clayd.shop
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    udp: true
+    tls: true
+    servername: 8d3887t.nl25.h1clayd.shop
+    sni: 8d3887t.nl25.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+  - type: ss
+    name: 美国1 (12)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 美国1 (13)
+    server: 164.5.225.125
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    sni: 55661dt.nl9.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+  - type: hysteria2
+    name: 美国1 (14)
+    server: 89.40.70.197
+    port: 443
+    password: a4b069f8-c87a-424a-a196-46743963f06c
+    udp: true
+    servername: big2.cf-data-sync.ru
+    sni: big2.cf-data-sync.ru
+    skip-cert-verify: false
+  - type: vless
+    name: 美国1 (15)
+    server: ru1.meowcat.me
+    port: 443
+    uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+    udp: true
+    tls: true
+    servername: ru1.meowcat.me
+    sni: ru1.meowcat.me
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /3d1dff6cb6b2
+      host: ru1.meowcat.me
+      mode: auto
+  - type: vless
+    name: 美国1 (16)
+    server: 196.240.4.22
+    port: 443
+    uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+    udp: true
+    tls: true
+    servername: 4c922a45.ferrin.uk
+    sni: 4c922a45.ferrin.uk
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: firefox
+    network: xhttp
+    xhttp-opts:
+      path: /
+      mode: auto
+  - type: vless
+    name: 美国1 (17)
+    server: 196.240.4.22
+    port: 443
+    uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
+    udp: true
+    tls: true
+    servername: 4c922a45.ferrin.uk
+    sni: 4c922a45.ferrin.uk
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: firefox
+    network: xhttp
+    xhttp-opts:
+      path: /
+      mode: auto
+  - type: vless
+    name: 美国1 (18)
+    server: c3c488t.de27.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c3c488t.de27.hopnode.icu
+    sni: c3c488t.de27.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+      short-id: 755b0495328ac861
+  - type: vless
+    name: 美国1 (19)
+    server: 196.242.10.64
+    port: 443
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 805c0et.il1.safetunn.shop
+    sni: 805c0et.il1.safetunn.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
+      short-id: f29a40c384d08fe7
+  - type: wireguard
+    name: 美国1 (20)
+    server: 188.114.97.6
+    port: 7281
+    password: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    private-key: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    mtu: 1420
+  - type: wireguard
+    name: 美国1 (21)
+    server: 188.114.97.168
+    port: 1018
+    password: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    private-key: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    mtu: 1280
+  - type: wireguard
+    name: 美国1 (22)
+    server: 188.114.97.6
+    port: 7281
+    password: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    private-key: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    mtu: 1420
+  - type: vless
+    name: 美国1 (23)
+    server: 13.141.36.136
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: fc82dfx.nl8.h1clayd.click
+    sni: fc82dfx.nl8.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+      short-id: 7b2b1a14a6e0630d
+    network: xhttp
+    xhttp-opts:
+      path: /0616f2d729aa
+      mode: auto
+  - type: wireguard
+    name: 美国1 (24)
+    server: 188.114.97.168
+    port: 1018
+    password: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    private-key: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
+    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+    mtu: 1280
+  - type: vless
+    name: 美国1 (25)
+    server: 45.15.179.54
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    servername: bdc5a0t.lt4.h1clayd.click
+    sni: bdc5a0t.lt4.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - type: vless
+    name: 瑞典1
+    server: 94.185.83.38
+    port: 443
+    uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: brointelengence.com
+    sni: brointelengence.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: 1c3e8241a8743df9
+  - type: vless
+    name: 瑞典1 (2)
+    server: 94.185.83.38
+    port: 443
+    uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: brointelengence.com
+    sni: brointelengence.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: 1c3e8241a8743df9
+  - type: vless
+    name: 瑞典1 (3)
+    server: 94.185.83.38
+    port: 443
+    uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: brointelengence.com
+    sni: brointelengence.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: 1c3e8241a8743df9
+  - type: anytls
+    name: 台湾1
+    server: rtifgjdr.df6h451rh.xin
+    port: 443
+    password: 2902c46c8493
+    udp: true
+    tls: true
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+  - type: vless
+    name: 台湾1 (2)
+    server: free.fugui.lol
+    port: 47396
+    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: 台湾1 (3)
+    server: free.fugui.lol
+    port: 24519
+    uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: anytls
+    name: 台湾1 (4)
+    server: rtifgjdr.df6h451rh.xin
+    port: 443
+    password: 2902c46c8493
+    udp: true
+    tls: true
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+  - type: vless
+    name: 台湾1 (5)
+    server: free.fugui.lol
+    port: 47396
+    uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: anytls
+    name: 台湾1 (6)
+    server: a54ge.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - type: vless
+    name: 台湾1 (7)
+    server: free.fugui.lol
+    port: 51283
+    uuid: e9506a45-7e61-4a60-8a58-24023180b6fd
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: anytls
+    name: 香港1 (2)
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - type: anytls
+    name: 香港1 (3)
+    server: ibsdsf.df6h451rh.xin
+    port: 443
+    password: 2902c46c8493
+    udp: true
+    tls: true
+    servername: docs.microsoft.com
+    sni: docs.microsoft.com
+    skip-cert-verify: false
+  - type: anytls
+    name: 香港1 (4)
+    server: 5641sdds.df6h451rh.xin
+    port: 443
+    password: 0324fbc29561
+    udp: true
+    tls: true
+    servername: images.ctfassets.net
+    sni: images.ctfassets.net
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - type: vless
+    name: 新加坡1
+    server: 43.170.8.95
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+  - type: ss
+    name: 新西兰1 (2)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰1 (3)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (6)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (7)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (8)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (9)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (10)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (11)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (12)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (13)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (14)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利1 (15)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-47 | free-nodes
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-50 | free-nodes
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: SS-07 | free-nodes
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-48 | free-nodes
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: SS-01 | free-nodes
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-55 | free-nodes
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-53 | free-nodes
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-54 | free-nodes
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-56 | free-nodes
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-49 | free-nodes
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-51 | free-nodes
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: DE SS-52 | free-nodes
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: SS-04 | free-nodes (2)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: VLESS-19 | free-nodes
+    server: 153.56.231.249
+    port: 443
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    udp: true
+    tls: true
+    servername: b1fca7g.pl11.hopnode.icu
+    sni: b1fca7g.pl11.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+      short-id: 761e084bfa7e0c78
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 9de69a52a650
+  - type: vless
+    name: VLESS-37 | free-nodes
+    server: 13.141.51.162
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    sni: 55661dt.nl9.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+  - type: vless
+    name: VLESS-02 | free-nodes
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - type: ss
+    name: 新西兰1 (4)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: trojan
+    name: 日本2
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    udp: true
+    tls: true
+    servername: hk.catxstar.com
+    sni: hk.catxstar.com
+    skip-cert-verify: false
+  - type: hysteria2
+    name: 罗马尼亚1
+    server: big2.cf-data-sync.ru
+    port: 443
+    password: a4b069f8-c87a-424a-a196-46743963f06c
+    udp: true
+    servername: big2.cf-data-sync.ru
+    sni: big2.cf-data-sync.ru
+    skip-cert-verify: false
+  - type: hysteria2
+    name: 罗马尼亚2
+    server: big2.cf-data-sync.ru
+    port: 443
+    password: a4b069f8-c87a-424a-a196-46743963f06c
+    udp: true
+    servername: big2.cf-data-sync.ru
+    sni: big2.cf-data-sync.ru
+    skip-cert-verify: false
+  - type: vless
+    name: 🇳🇱 荷兰 | NLD
+    server: 185.134.203.106
+    port: 443
+    uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: ss
+    name: 🇮🇹 意大利 | ITA (7)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+proxy-groups:
+  - name: 🚀 节点选择
+    type: select
+    proxies:
+      - ♻️ 自动选择
+      - DIRECT
+      - 香港1
+      - 新西兰1
+      - DE SS-22 | free-nodes
+      - 美国1
+      - SS-03 | free-nodes
+      - SS-05 | free-nodes
+      - 新西兰+1
+      - 新西兰+3
+      - 🇮🇹 意大利 | ITA
+      - 新西兰+3 (2)
+      - DE SS-16 | free-nodes
+      - 🇮🇹 意大利 | ITA (2)
+      - 🇮🇹 意大利 | ITA (3)
+      - 🇮🇹 意大利 | ITA (4)
+      - DE SS-23 | free-nodes
+      - DE SS-24 | free-nodes
+      - 🇮🇹 意大利 | ITA (5)
+      - DE SS-17 | free-nodes
+      - SS-04 | free-nodes
+      - 意大利1
+      - 意大利1 (2)
+      - SS-06 | free-nodes
+      - 意大利1 (3)
+      - 意大利1 (4)
+      - 美国1 (2)
+      - DE SS-23 | free-nodes (2)
+      - 意大利1 (5)
+      - 🇮🇹 意大利 | ITA (6)
+      - 美国1 (3)
+      - 美国12
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - US_美国1
+      - 🇮🇹_IT_意大利_IPV4 (4)
+      - 🇮🇹_IT_意大利_IPV4
+      - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (3)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇹🇼_TW_台湾_IPV4
+      - 德国1
+      - 德国1 (2)
+      - 德国1 (3)
+      - 德国1 (4)
+      - 俄罗斯1
+      - 俄罗斯1 (2)
+      - 俄罗斯1 (3)
+      - 俄罗斯1 (4)
+      - 荷兰1
+      - 荷兰1 (2)
+      - 荷兰1 (3)
+      - 荷兰1 (4)
+      - 荷兰1 (5)
+      - 美国1 (4)
+      - 美国1 (5)
+      - 美国1 (6)
+      - 美国1 (7)
+      - 美国1 (8)
+      - 美国1 (9)
+      - 美国1 (10)
+      - 美国1 (11)
+      - 美国1 (12)
+      - 美国1 (13)
+      - 美国1 (14)
+      - 美国1 (15)
+      - 美国1 (16)
+      - 美国1 (17)
+      - 美国1 (18)
+      - 美国1 (19)
+      - 美国1 (20)
+      - 美国1 (21)
+      - 美国1 (22)
+      - 美国1 (23)
+      - 美国1 (24)
+      - 美国1 (25)
+      - 瑞典1
+      - 瑞典1 (2)
+      - 瑞典1 (3)
+      - 台湾1
+      - 台湾1 (2)
+      - 台湾1 (3)
+      - 台湾1 (4)
+      - 台湾1 (5)
+      - 台湾1 (6)
+      - 台湾1 (7)
+      - 香港1 (2)
+      - 香港1 (3)
+      - 香港1 (4)
+      - 新加坡1
+      - 新西兰1 (2)
+      - 新西兰1 (3)
+      - 意大利1 (6)
+      - 意大利1 (7)
+      - 意大利1 (8)
+      - 意大利1 (9)
+      - 意大利1 (10)
+      - 意大利1 (11)
+      - 意大利1 (12)
+      - 意大利1 (13)
+      - 意大利1 (14)
+      - 意大利1 (15)
+      - DE SS-47 | free-nodes
+      - DE SS-50 | free-nodes
+      - SS-07 | free-nodes
+      - DE SS-48 | free-nodes
+      - SS-01 | free-nodes
+      - DE SS-55 | free-nodes
+      - DE SS-53 | free-nodes
+      - DE SS-54 | free-nodes
+      - DE SS-56 | free-nodes
+      - DE SS-49 | free-nodes
+      - DE SS-51 | free-nodes
+      - DE SS-52 | free-nodes
+      - SS-04 | free-nodes (2)
+      - VLESS-19 | free-nodes
+      - VLESS-37 | free-nodes
+      - VLESS-02 | free-nodes
+      - 新西兰1 (4)
+      - 日本2
+      - 罗马尼亚1
+      - 罗马尼亚2
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA (7)
+  - name: ♻️ 自动选择
+    type: url-test
+    proxies:
+      - 香港1
+      - 新西兰1
+      - DE SS-22 | free-nodes
+      - 美国1
+      - SS-03 | free-nodes
+      - SS-05 | free-nodes
+      - 新西兰+1
+      - 新西兰+3
+      - 🇮🇹 意大利 | ITA
+      - 新西兰+3 (2)
+      - DE SS-16 | free-nodes
+      - 🇮🇹 意大利 | ITA (2)
+      - 🇮🇹 意大利 | ITA (3)
+      - 🇮🇹 意大利 | ITA (4)
+      - DE SS-23 | free-nodes
+      - DE SS-24 | free-nodes
+      - 🇮🇹 意大利 | ITA (5)
+      - DE SS-17 | free-nodes
+      - SS-04 | free-nodes
+      - 意大利1
+      - 意大利1 (2)
+      - SS-06 | free-nodes
+      - 意大利1 (3)
+      - 意大利1 (4)
+      - 美国1 (2)
+      - DE SS-23 | free-nodes (2)
+      - 意大利1 (5)
+      - 🇮🇹 意大利 | ITA (6)
+      - 美国1 (3)
+      - 美国12
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - US_美国1
+      - 🇮🇹_IT_意大利_IPV4 (4)
+      - 🇮🇹_IT_意大利_IPV4
+      - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (3)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇹🇼_TW_台湾_IPV4
+      - 德国1
+      - 德国1 (2)
+      - 德国1 (3)
+      - 德国1 (4)
+      - 俄罗斯1
+      - 俄罗斯1 (2)
+      - 俄罗斯1 (3)
+      - 俄罗斯1 (4)
+      - 荷兰1
+      - 荷兰1 (2)
+      - 荷兰1 (3)
+      - 荷兰1 (4)
+      - 荷兰1 (5)
+      - 美国1 (4)
+      - 美国1 (5)
+      - 美国1 (6)
+      - 美国1 (7)
+      - 美国1 (8)
+      - 美国1 (9)
+      - 美国1 (10)
+      - 美国1 (11)
+      - 美国1 (12)
+      - 美国1 (13)
+      - 美国1 (14)
+      - 美国1 (15)
+      - 美国1 (16)
+      - 美国1 (17)
+      - 美国1 (18)
+      - 美国1 (19)
+      - 美国1 (20)
+      - 美国1 (21)
+      - 美国1 (22)
+      - 美国1 (23)
+      - 美国1 (24)
+      - 美国1 (25)
+      - 瑞典1
+      - 瑞典1 (2)
+      - 瑞典1 (3)
+      - 台湾1
+      - 台湾1 (2)
+      - 台湾1 (3)
+      - 台湾1 (4)
+      - 台湾1 (5)
+      - 台湾1 (6)
+      - 台湾1 (7)
+      - 香港1 (2)
+      - 香港1 (3)
+      - 香港1 (4)
+      - 新加坡1
+      - 新西兰1 (2)
+      - 新西兰1 (3)
+      - 意大利1 (6)
+      - 意大利1 (7)
+      - 意大利1 (8)
+      - 意大利1 (9)
+      - 意大利1 (10)
+      - 意大利1 (11)
+      - 意大利1 (12)
+      - 意大利1 (13)
+      - 意大利1 (14)
+      - 意大利1 (15)
+      - DE SS-47 | free-nodes
+      - DE SS-50 | free-nodes
+      - SS-07 | free-nodes
+      - DE SS-48 | free-nodes
+      - SS-01 | free-nodes
+      - DE SS-55 | free-nodes
+      - DE SS-53 | free-nodes
+      - DE SS-54 | free-nodes
+      - DE SS-56 | free-nodes
+      - DE SS-49 | free-nodes
+      - DE SS-51 | free-nodes
+      - DE SS-52 | free-nodes
+      - SS-04 | free-nodes (2)
+      - VLESS-19 | free-nodes
+      - VLESS-37 | free-nodes
+      - VLESS-02 | free-nodes
+      - 新西兰1 (4)
+      - 日本2
+      - 罗马尼亚1
+      - 罗马尼亚2
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA (7)
+    url: http://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🌍 国外媒体
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - ♻️ 自动选择
+      - 🎯 全球直连
+      - 香港1
+      - 新西兰1
+      - DE SS-22 | free-nodes
+      - 美国1
+      - SS-03 | free-nodes
+      - SS-05 | free-nodes
+      - 新西兰+1
+      - 新西兰+3
+      - 🇮🇹 意大利 | ITA
+      - 新西兰+3 (2)
+      - DE SS-16 | free-nodes
+      - 🇮🇹 意大利 | ITA (2)
+      - 🇮🇹 意大利 | ITA (3)
+      - 🇮🇹 意大利 | ITA (4)
+      - DE SS-23 | free-nodes
+      - DE SS-24 | free-nodes
+      - 🇮🇹 意大利 | ITA (5)
+      - DE SS-17 | free-nodes
+      - SS-04 | free-nodes
+      - 意大利1
+      - 意大利1 (2)
+      - SS-06 | free-nodes
+      - 意大利1 (3)
+      - 意大利1 (4)
+      - 美国1 (2)
+      - DE SS-23 | free-nodes (2)
+      - 意大利1 (5)
+      - 🇮🇹 意大利 | ITA (6)
+      - 美国1 (3)
+      - 美国12
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - US_美国1
+      - 🇮🇹_IT_意大利_IPV4 (4)
+      - 🇮🇹_IT_意大利_IPV4
+      - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (3)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇹🇼_TW_台湾_IPV4
+      - 德国1
+      - 德国1 (2)
+      - 德国1 (3)
+      - 德国1 (4)
+      - 俄罗斯1
+      - 俄罗斯1 (2)
+      - 俄罗斯1 (3)
+      - 俄罗斯1 (4)
+      - 荷兰1
+      - 荷兰1 (2)
+      - 荷兰1 (3)
+      - 荷兰1 (4)
+      - 荷兰1 (5)
+      - 美国1 (4)
+      - 美国1 (5)
+      - 美国1 (6)
+      - 美国1 (7)
+      - 美国1 (8)
+      - 美国1 (9)
+      - 美国1 (10)
+      - 美国1 (11)
+      - 美国1 (12)
+      - 美国1 (13)
+      - 美国1 (14)
+      - 美国1 (15)
+      - 美国1 (16)
+      - 美国1 (17)
+      - 美国1 (18)
+      - 美国1 (19)
+      - 美国1 (20)
+      - 美国1 (21)
+      - 美国1 (22)
+      - 美国1 (23)
+      - 美国1 (24)
+      - 美国1 (25)
+      - 瑞典1
+      - 瑞典1 (2)
+      - 瑞典1 (3)
+      - 台湾1
+      - 台湾1 (2)
+      - 台湾1 (3)
+      - 台湾1 (4)
+      - 台湾1 (5)
+      - 台湾1 (6)
+      - 台湾1 (7)
+      - 香港1 (2)
+      - 香港1 (3)
+      - 香港1 (4)
+      - 新加坡1
+      - 新西兰1 (2)
+      - 新西兰1 (3)
+      - 意大利1 (6)
+      - 意大利1 (7)
+      - 意大利1 (8)
+      - 意大利1 (9)
+      - 意大利1 (10)
+      - 意大利1 (11)
+      - 意大利1 (12)
+      - 意大利1 (13)
+      - 意大利1 (14)
+      - 意大利1 (15)
+      - DE SS-47 | free-nodes
+      - DE SS-50 | free-nodes
+      - SS-07 | free-nodes
+      - DE SS-48 | free-nodes
+      - SS-01 | free-nodes
+      - DE SS-55 | free-nodes
+      - DE SS-53 | free-nodes
+      - DE SS-54 | free-nodes
+      - DE SS-56 | free-nodes
+      - DE SS-49 | free-nodes
+      - DE SS-51 | free-nodes
+      - DE SS-52 | free-nodes
+      - SS-04 | free-nodes (2)
+      - VLESS-19 | free-nodes
+      - VLESS-37 | free-nodes
+      - VLESS-02 | free-nodes
+      - 新西兰1 (4)
+      - 日本2
+      - 罗马尼亚1
+      - 罗马尼亚2
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA (7)
+  - name: 📲 电报信息
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 香港1
+      - 新西兰1
+      - DE SS-22 | free-nodes
+      - 美国1
+      - SS-03 | free-nodes
+      - SS-05 | free-nodes
+      - 新西兰+1
+      - 新西兰+3
+      - 🇮🇹 意大利 | ITA
+      - 新西兰+3 (2)
+      - DE SS-16 | free-nodes
+      - 🇮🇹 意大利 | ITA (2)
+      - 🇮🇹 意大利 | ITA (3)
+      - 🇮🇹 意大利 | ITA (4)
+      - DE SS-23 | free-nodes
+      - DE SS-24 | free-nodes
+      - 🇮🇹 意大利 | ITA (5)
+      - DE SS-17 | free-nodes
+      - SS-04 | free-nodes
+      - 意大利1
+      - 意大利1 (2)
+      - SS-06 | free-nodes
+      - 意大利1 (3)
+      - 意大利1 (4)
+      - 美国1 (2)
+      - DE SS-23 | free-nodes (2)
+      - 意大利1 (5)
+      - 🇮🇹 意大利 | ITA (6)
+      - 美国1 (3)
+      - 美国12
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - US_美国1
+      - 🇮🇹_IT_意大利_IPV4 (4)
+      - 🇮🇹_IT_意大利_IPV4
+      - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (3)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇹🇼_TW_台湾_IPV4
+      - 德国1
+      - 德国1 (2)
+      - 德国1 (3)
+      - 德国1 (4)
+      - 俄罗斯1
+      - 俄罗斯1 (2)
+      - 俄罗斯1 (3)
+      - 俄罗斯1 (4)
+      - 荷兰1
+      - 荷兰1 (2)
+      - 荷兰1 (3)
+      - 荷兰1 (4)
+      - 荷兰1 (5)
+      - 美国1 (4)
+      - 美国1 (5)
+      - 美国1 (6)
+      - 美国1 (7)
+      - 美国1 (8)
+      - 美国1 (9)
+      - 美国1 (10)
+      - 美国1 (11)
+      - 美国1 (12)
+      - 美国1 (13)
+      - 美国1 (14)
+      - 美国1 (15)
+      - 美国1 (16)
+      - 美国1 (17)
+      - 美国1 (18)
+      - 美国1 (19)
+      - 美国1 (20)
+      - 美国1 (21)
+      - 美国1 (22)
+      - 美国1 (23)
+      - 美国1 (24)
+      - 美国1 (25)
+      - 瑞典1
+      - 瑞典1 (2)
+      - 瑞典1 (3)
+      - 台湾1
+      - 台湾1 (2)
+      - 台湾1 (3)
+      - 台湾1 (4)
+      - 台湾1 (5)
+      - 台湾1 (6)
+      - 台湾1 (7)
+      - 香港1 (2)
+      - 香港1 (3)
+      - 香港1 (4)
+      - 新加坡1
+      - 新西兰1 (2)
+      - 新西兰1 (3)
+      - 意大利1 (6)
+      - 意大利1 (7)
+      - 意大利1 (8)
+      - 意大利1 (9)
+      - 意大利1 (10)
+      - 意大利1 (11)
+      - 意大利1 (12)
+      - 意大利1 (13)
+      - 意大利1 (14)
+      - 意大利1 (15)
+      - DE SS-47 | free-nodes
+      - DE SS-50 | free-nodes
+      - SS-07 | free-nodes
+      - DE SS-48 | free-nodes
+      - SS-01 | free-nodes
+      - DE SS-55 | free-nodes
+      - DE SS-53 | free-nodes
+      - DE SS-54 | free-nodes
+      - DE SS-56 | free-nodes
+      - DE SS-49 | free-nodes
+      - DE SS-51 | free-nodes
+      - DE SS-52 | free-nodes
+      - SS-04 | free-nodes (2)
+      - VLESS-19 | free-nodes
+      - VLESS-37 | free-nodes
+      - VLESS-02 | free-nodes
+      - 新西兰1 (4)
+      - 日本2
+      - 罗马尼亚1
+      - 罗马尼亚2
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA (7)
+  - name: Ⓜ️ 微软服务
+    type: select
+    proxies:
+      - 🎯 全球直连
+      - 🚀 节点选择
+      - 香港1
+      - 新西兰1
+      - DE SS-22 | free-nodes
+      - 美国1
+      - SS-03 | free-nodes
+      - SS-05 | free-nodes
+      - 新西兰+1
+      - 新西兰+3
+      - 🇮🇹 意大利 | ITA
+      - 新西兰+3 (2)
+      - DE SS-16 | free-nodes
+      - 🇮🇹 意大利 | ITA (2)
+      - 🇮🇹 意大利 | ITA (3)
+      - 🇮🇹 意大利 | ITA (4)
+      - DE SS-23 | free-nodes
+      - DE SS-24 | free-nodes
+      - 🇮🇹 意大利 | ITA (5)
+      - DE SS-17 | free-nodes
+      - SS-04 | free-nodes
+      - 意大利1
+      - 意大利1 (2)
+      - SS-06 | free-nodes
+      - 意大利1 (3)
+      - 意大利1 (4)
+      - 美国1 (2)
+      - DE SS-23 | free-nodes (2)
+      - 意大利1 (5)
+      - 🇮🇹 意大利 | ITA (6)
+      - 美国1 (3)
+      - 美国12
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - US_美国1
+      - 🇮🇹_IT_意大利_IPV4 (4)
+      - 🇮🇹_IT_意大利_IPV4
+      - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (3)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇹🇼_TW_台湾_IPV4
+      - 德国1
+      - 德国1 (2)
+      - 德国1 (3)
+      - 德国1 (4)
+      - 俄罗斯1
+      - 俄罗斯1 (2)
+      - 俄罗斯1 (3)
+      - 俄罗斯1 (4)
+      - 荷兰1
+      - 荷兰1 (2)
+      - 荷兰1 (3)
+      - 荷兰1 (4)
+      - 荷兰1 (5)
+      - 美国1 (4)
+      - 美国1 (5)
+      - 美国1 (6)
+      - 美国1 (7)
+      - 美国1 (8)
+      - 美国1 (9)
+      - 美国1 (10)
+      - 美国1 (11)
+      - 美国1 (12)
+      - 美国1 (13)
+      - 美国1 (14)
+      - 美国1 (15)
+      - 美国1 (16)
+      - 美国1 (17)
+      - 美国1 (18)
+      - 美国1 (19)
+      - 美国1 (20)
+      - 美国1 (21)
+      - 美国1 (22)
+      - 美国1 (23)
+      - 美国1 (24)
+      - 美国1 (25)
+      - 瑞典1
+      - 瑞典1 (2)
+      - 瑞典1 (3)
+      - 台湾1
+      - 台湾1 (2)
+      - 台湾1 (3)
+      - 台湾1 (4)
+      - 台湾1 (5)
+      - 台湾1 (6)
+      - 台湾1 (7)
+      - 香港1 (2)
+      - 香港1 (3)
+      - 香港1 (4)
+      - 新加坡1
+      - 新西兰1 (2)
+      - 新西兰1 (3)
+      - 意大利1 (6)
+      - 意大利1 (7)
+      - 意大利1 (8)
+      - 意大利1 (9)
+      - 意大利1 (10)
+      - 意大利1 (11)
+      - 意大利1 (12)
+      - 意大利1 (13)
+      - 意大利1 (14)
+      - 意大利1 (15)
+      - DE SS-47 | free-nodes
+      - DE SS-50 | free-nodes
+      - SS-07 | free-nodes
+      - DE SS-48 | free-nodes
+      - SS-01 | free-nodes
+      - DE SS-55 | free-nodes
+      - DE SS-53 | free-nodes
+      - DE SS-54 | free-nodes
+      - DE SS-56 | free-nodes
+      - DE SS-49 | free-nodes
+      - DE SS-51 | free-nodes
+      - DE SS-52 | free-nodes
+      - SS-04 | free-nodes (2)
+      - VLESS-19 | free-nodes
+      - VLESS-37 | free-nodes
+      - VLESS-02 | free-nodes
+      - 新西兰1 (4)
+      - 日本2
+      - 罗马尼亚1
+      - 罗马尼亚2
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA (7)
+  - name: 🍎 苹果服务
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - 香港1
+      - 新西兰1
+      - DE SS-22 | free-nodes
+      - 美国1
+      - SS-03 | free-nodes
+      - SS-05 | free-nodes
+      - 新西兰+1
+      - 新西兰+3
+      - 🇮🇹 意大利 | ITA
+      - 新西兰+3 (2)
+      - DE SS-16 | free-nodes
+      - 🇮🇹 意大利 | ITA (2)
+      - 🇮🇹 意大利 | ITA (3)
+      - 🇮🇹 意大利 | ITA (4)
+      - DE SS-23 | free-nodes
+      - DE SS-24 | free-nodes
+      - 🇮🇹 意大利 | ITA (5)
+      - DE SS-17 | free-nodes
+      - SS-04 | free-nodes
+      - 意大利1
+      - 意大利1 (2)
+      - SS-06 | free-nodes
+      - 意大利1 (3)
+      - 意大利1 (4)
+      - 美国1 (2)
+      - DE SS-23 | free-nodes (2)
+      - 意大利1 (5)
+      - 🇮🇹 意大利 | ITA (6)
+      - 美国1 (3)
+      - 美国12
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - US_美国1
+      - 🇮🇹_IT_意大利_IPV4 (4)
+      - 🇮🇹_IT_意大利_IPV4
+      - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (3)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇹🇼_TW_台湾_IPV4
+      - 德国1
+      - 德国1 (2)
+      - 德国1 (3)
+      - 德国1 (4)
+      - 俄罗斯1
+      - 俄罗斯1 (2)
+      - 俄罗斯1 (3)
+      - 俄罗斯1 (4)
+      - 荷兰1
+      - 荷兰1 (2)
+      - 荷兰1 (3)
+      - 荷兰1 (4)
+      - 荷兰1 (5)
+      - 美国1 (4)
+      - 美国1 (5)
+      - 美国1 (6)
+      - 美国1 (7)
+      - 美国1 (8)
+      - 美国1 (9)
+      - 美国1 (10)
+      - 美国1 (11)
+      - 美国1 (12)
+      - 美国1 (13)
+      - 美国1 (14)
+      - 美国1 (15)
+      - 美国1 (16)
+      - 美国1 (17)
+      - 美国1 (18)
+      - 美国1 (19)
+      - 美国1 (20)
+      - 美国1 (21)
+      - 美国1 (22)
+      - 美国1 (23)
+      - 美国1 (24)
+      - 美国1 (25)
+      - 瑞典1
+      - 瑞典1 (2)
+      - 瑞典1 (3)
+      - 台湾1
+      - 台湾1 (2)
+      - 台湾1 (3)
+      - 台湾1 (4)
+      - 台湾1 (5)
+      - 台湾1 (6)
+      - 台湾1 (7)
+      - 香港1 (2)
+      - 香港1 (3)
+      - 香港1 (4)
+      - 新加坡1
+      - 新西兰1 (2)
+      - 新西兰1 (3)
+      - 意大利1 (6)
+      - 意大利1 (7)
+      - 意大利1 (8)
+      - 意大利1 (9)
+      - 意大利1 (10)
+      - 意大利1 (11)
+      - 意大利1 (12)
+      - 意大利1 (13)
+      - 意大利1 (14)
+      - 意大利1 (15)
+      - DE SS-47 | free-nodes
+      - DE SS-50 | free-nodes
+      - SS-07 | free-nodes
+      - DE SS-48 | free-nodes
+      - SS-01 | free-nodes
+      - DE SS-55 | free-nodes
+      - DE SS-53 | free-nodes
+      - DE SS-54 | free-nodes
+      - DE SS-56 | free-nodes
+      - DE SS-49 | free-nodes
+      - DE SS-51 | free-nodes
+      - DE SS-52 | free-nodes
+      - SS-04 | free-nodes (2)
+      - VLESS-19 | free-nodes
+      - VLESS-37 | free-nodes
+      - VLESS-02 | free-nodes
+      - 新西兰1 (4)
+      - 日本2
+      - 罗马尼亚1
+      - 罗马尼亚2
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA (7)
+  - name: 🎯 全球直连
+    type: select
+    proxies:
+      - DIRECT
+      - 🚀 节点选择
+      - ♻️ 自动选择
+  - name: 🛑 全球拦截
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🍃 应用净化
+    type: select
+    proxies:
+      - REJECT
+      - DIRECT
+  - name: 🐟 漏网之鱼
+    type: select
+    proxies:
+      - 🚀 节点选择
+      - 🎯 全球直连
+      - ♻️ 自动选择
+      - 香港1
+      - 新西兰1
+      - DE SS-22 | free-nodes
+      - 美国1
+      - SS-03 | free-nodes
+      - SS-05 | free-nodes
+      - 新西兰+1
+      - 新西兰+3
+      - 🇮🇹 意大利 | ITA
+      - 新西兰+3 (2)
+      - DE SS-16 | free-nodes
+      - 🇮🇹 意大利 | ITA (2)
+      - 🇮🇹 意大利 | ITA (3)
+      - 🇮🇹 意大利 | ITA (4)
+      - DE SS-23 | free-nodes
+      - DE SS-24 | free-nodes
+      - 🇮🇹 意大利 | ITA (5)
+      - DE SS-17 | free-nodes
+      - SS-04 | free-nodes
+      - 意大利1
+      - 意大利1 (2)
+      - SS-06 | free-nodes
+      - 意大利1 (3)
+      - 意大利1 (4)
+      - 美国1 (2)
+      - DE SS-23 | free-nodes (2)
+      - 意大利1 (5)
+      - 🇮🇹 意大利 | ITA (6)
+      - 美国1 (3)
+      - 美国12
+      - 🇭🇰_HK_香港_IPV4
+      - 🇹🇼_TW_台湾_IPV4 (2)
+      - US_美国1
+      - 🇮🇹_IT_意大利_IPV4 (4)
+      - 🇮🇹_IT_意大利_IPV4
+      - 🇮🇹_IT_意大利_IPV4 (5)
+      - 🇮🇹_IT_意大利_IPV4 (3)
+      - 🇮🇹_IT_意大利_IPV4 (8)
+      - 🇮🇹_IT_意大利_IPV4 (6)
+      - 🇮🇹_IT_意大利_IPV4 (7)
+      - 🇹🇼_TW_台湾_IPV4
+      - 德国1
+      - 德国1 (2)
+      - 德国1 (3)
+      - 德国1 (4)
+      - 俄罗斯1
+      - 俄罗斯1 (2)
+      - 俄罗斯1 (3)
+      - 俄罗斯1 (4)
+      - 荷兰1
+      - 荷兰1 (2)
+      - 荷兰1 (3)
+      - 荷兰1 (4)
+      - 荷兰1 (5)
+      - 美国1 (4)
+      - 美国1 (5)
+      - 美国1 (6)
+      - 美国1 (7)
+      - 美国1 (8)
+      - 美国1 (9)
+      - 美国1 (10)
+      - 美国1 (11)
+      - 美国1 (12)
+      - 美国1 (13)
+      - 美国1 (14)
+      - 美国1 (15)
+      - 美国1 (16)
+      - 美国1 (17)
+      - 美国1 (18)
+      - 美国1 (19)
+      - 美国1 (20)
+      - 美国1 (21)
+      - 美国1 (22)
+      - 美国1 (23)
+      - 美国1 (24)
+      - 美国1 (25)
+      - 瑞典1
+      - 瑞典1 (2)
+      - 瑞典1 (3)
+      - 台湾1
+      - 台湾1 (2)
+      - 台湾1 (3)
+      - 台湾1 (4)
+      - 台湾1 (5)
+      - 台湾1 (6)
+      - 台湾1 (7)
+      - 香港1 (2)
+      - 香港1 (3)
+      - 香港1 (4)
+      - 新加坡1
+      - 新西兰1 (2)
+      - 新西兰1 (3)
+      - 意大利1 (6)
+      - 意大利1 (7)
+      - 意大利1 (8)
+      - 意大利1 (9)
+      - 意大利1 (10)
+      - 意大利1 (11)
+      - 意大利1 (12)
+      - 意大利1 (13)
+      - 意大利1 (14)
+      - 意大利1 (15)
+      - DE SS-47 | free-nodes
+      - DE SS-50 | free-nodes
+      - SS-07 | free-nodes
+      - DE SS-48 | free-nodes
+      - SS-01 | free-nodes
+      - DE SS-55 | free-nodes
+      - DE SS-53 | free-nodes
+      - DE SS-54 | free-nodes
+      - DE SS-56 | free-nodes
+      - DE SS-49 | free-nodes
+      - DE SS-51 | free-nodes
+      - DE SS-52 | free-nodes
+      - SS-04 | free-nodes (2)
+      - VLESS-19 | free-nodes
+      - VLESS-37 | free-nodes
+      - VLESS-02 | free-nodes
+      - 新西兰1 (4)
+      - 日本2
+      - 罗马尼亚1
+      - 罗马尼亚2
+      - 🇳🇱 荷兰 | NLD
+      - 🇮🇹 意大利 | ITA (7)
+rule-providers:
+  LocalAreaNetwork:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
+    path: ./rules/LocalAreaNetwork.list
+    interval: 86400
+  BanAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanAD.list
+    path: ./rules/BanAD.list
+    interval: 86400
+  BanProgramAD:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
+    path: ./rules/BanProgramAD.list
+    interval: 86400
+  GoogleCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/GoogleCN.list
+    path: ./rules/GoogleCN.list
+    interval: 86400
+  SteamCN:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/SteamCN.list
+    path: ./rules/SteamCN.list
+    interval: 86400
+  Microsoft:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
+    path: ./rules/Microsoft.list
+    interval: 86400
+  Apple:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
+    path: ./rules/Apple.list
+    interval: 86400
+  ProxyMedia:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
+    path: ./rules/ProxyMedia.list
+    interval: 86400
+  Telegram:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list
+    path: ./rules/Telegram.list
+    interval: 86400
+  ProxyLite:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyLite.list
+    path: ./rules/ProxyLite.list
+    interval: 86400
+  ChinaDomain:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaDomain.list
+    path: ./rules/ChinaDomain.list
+    interval: 86400
+  ChinaCompanyIp:
+    type: http
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ChinaCompanyIp.list
+    path: ./rules/ChinaCompanyIp.list
+    interval: 86400
+rules:
+  - DOMAIN-SUFFIX,nodebuf.com,🚀 节点选择
+  - RULE-SET,LocalAreaNetwork,🎯 全球直连
+  - RULE-SET,BanAD,🛑 全球拦截
+  - RULE-SET,BanProgramAD,🍃 应用净化
+  - RULE-SET,GoogleCN,🎯 全球直连
+  - RULE-SET,SteamCN,🎯 全球直连
+  - RULE-SET,Microsoft,Ⓜ️ 微软服务
+  - RULE-SET,Apple,🍎 苹果服务
+  - RULE-SET,ProxyMedia,🌍 国外媒体
+  - RULE-SET,Telegram,📲 电报信息
+  - RULE-SET,ProxyLite,🚀 节点选择
+  - RULE-SET,ChinaDomain,🎯 全球直连
+  - RULE-SET,ChinaCompanyIp,🎯 全球直连
+  - GEOIP,CN,🎯 全球直连
+  - MATCH,🐟 漏网之鱼
